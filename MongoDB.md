@@ -3,7 +3,7 @@
 To import a database collection, use the [*mongoimport*][1] command:
 
 ```
-mongoimport -d shernow-dev -c collection_name --type json --file path/to/file.js
+mongoimport -d shernow-dev -c collection_name --type json --file path/to/file.json
 ```
 
 ### Mock data
