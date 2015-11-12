@@ -1,4 +1,4 @@
-### Importing database collection
+### Importing a collection
 
 To import a database collection, use the [*mongoimport*][1] command:
 
