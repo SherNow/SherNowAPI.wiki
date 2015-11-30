@@ -1,6 +1,14 @@
+### Exporting a collection
+
+To export a database collection, you can use the [*mongoexport*][1] command like so:
+
+```
+mongoexport -d shernow-dev -c collection_name --out filename.json
+```
+
 ### Importing a collection
 
-To import a database collection, use the [*mongoimport*][1] command:
+To import a database collection, use the [*mongoimport*][2] command:
 
 ```
 mongoimport -d shernow-dev -c collection_name --type json --file path/to/file.json
@@ -18,4 +26,5 @@ Mongo dumped collections from APIs data
 - [parkings.json]
 (https://gist.githubusercontent.com/lacoursieresimon/533d715ac77a049ae74a/raw/abda9cc89ba56eccc4d146b7c50248e8dfa2f804/parkings.json)
 
-  [1]: https://docs.mongodb.org/manual/reference/program/mongoimport/
+  [1]: https://docs.mongodb.org/manual/reference/program/mongoexport/
+  [2]: https://docs.mongodb.org/manual/reference/program/mongoimport/
