@@ -25,6 +25,8 @@ Mongo dumped collections from APIs data
 (https://gist.githubusercontent.com/lacoursieresimon/c9fe12ff6dde6dde5cc3/raw/c0f55719aad0b155597b6b93afe53717901fe46a/restaurants.json)
 - [parkings.json]
 (https://gist.githubusercontent.com/lacoursieresimon/533d715ac77a049ae74a/raw/abda9cc89ba56eccc4d146b7c50248e8dfa2f804/parkings.json)
+- [events.json]
+(https://gist.githubusercontent.com/mrancourt/44f03f8b550f108ea2a2/raw/f615c507ecfc543765d8616f63a0da3aadf7971b/events.json)
 
   [1]: https://docs.mongodb.org/manual/reference/program/mongoexport/
   [2]: https://docs.mongodb.org/manual/reference/program/mongoimport/
