@@ -20,7 +20,7 @@ Note: for restaurants.json and parkings.json, add `--jsonArray` at the end of th
 Mongo dumped collections from APIs data
 
 - [wifis.json](https://gist.githubusercontent.com/mrancourt/5e7e955d7e3ba3f72890/raw/cff1bd851d7c007439aa50615aba482f63061d5b/wifis.json)
-- [garbages.json](https://gist.githubusercontent.com/mrancourt/db92c29b1b1076343e0f/raw/82139bffeb6fd2707441023491243affd338eff0/garbages.json)
+- [garbages.json](https://gist.githubusercontent.com/mrancourt/db92c29b1b1076343e0f/raw/0484987dabf7dd12e722f46fcda8f1c5295058e3/garbages.json)
 - [restaurants.json]
 (https://gist.githubusercontent.com/lacoursieresimon/c9fe12ff6dde6dde5cc3/raw/c0f55719aad0b155597b6b93afe53717901fe46a/restaurants.json)
 - [parkings.json]
